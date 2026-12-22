@@ -5,7 +5,7 @@
 
 <!-- ## Software Developer from India 🇮🇳 -->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge)](https://csshravankumar.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge)](https://csshravankumar.pages.dev)
 <!-- [![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=readme&logoColor=white)](https://drive.google.com/file/d/1jcjIqzBunI3wWhbTgkUBFxDLccZHp4kF/view?usp=sharing) -->
 
 </div>
